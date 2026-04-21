@@ -1,0 +1,116 @@
+.custom-navbar {
+  position: fixed;
+  width: 100%;
+  z-index: 999;
+  transition: all 0.35s ease;
+  background: transparent;
+}
+
+/* لما نعمل scroll */
+.custom-navbar.scrolled {
+  background: rgba(15, 23, 42, 0.85);
+  /* backdrop-filter: blur(15px); */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* 👇 hide animation */
+.custom-navbar.hidden {
+  transform: translateY(-100%);
+  transition: transform 0.35s ease;
+}
+
+/* default visible */
+.custom-navbar {
+  transform: translateY(0);
+}
+
+/* links */
+.nav-links a {
+  color: #cbd5e1 !important;
+  margin: 0 12px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00d4ff !important;
+}
+
+.nav-links a.active {
+  color: #00d4ff !important;
+}
+
+/* logo */
+.logo {
+  font-weight: bold;
+  color: white !important;
+}
+
+.logo span {
+  color: #00d4ff;
+}
+
+/* 
+
+*/
+
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: 20px;
+}
+
+/* CV BUTTON */
+.cv-btn {
+  padding: 8px 18px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #00d4ff, #0077ff);
+  color: #f0efef;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0, 212, 255, 0.2);
+}
+
+.cv-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 212, 255, 0.35);
+  color: #000000 ;
+}
+.cv-btn:hover {
+  color: #000000;
+}   
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icons a {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  color: #cbd5e1;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* hover effect */
+.social-icons a:hover {
+  background: #00d4ff;
+  color: #000000;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 212, 255, 0.25);
+}
+.social-icons a:hover i {
+color: black;
+}
